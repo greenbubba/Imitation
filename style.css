@@ -1,0 +1,76 @@
+body {
+  margin: 20px;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.penguins img {
+  width: 300px;
+  height: 200px;
+  border-radius: 50%;
+  border: 1px solid black;
+  object-fit: cover;
+  filter: sepia(0.3);
+}
+
+.football {
+  display: inline-block;
+  line-height: 0;
+  background: white;
+}
+
+.football img {
+  display: block;
+  width: 360px;
+  height: 180px;
+  border: 36px solid black;
+  border-image: url("tic-tac-toe.png") 31% round;
+  filter: grayscale(100%);
+}
+
+.dinosaur img {
+  width: 200px;
+  filter: hue-rotate(85deg);
+}
+
+.seagull img {
+  width: 300px;
+  padding: 20px;
+  background: linear-gradient(135deg, #7f7ff0, white);
+  box-shadow: 0 8px 8px gray;
+}
+
+.butterfly img {
+  width: 340px;
+  height: 220px;
+  object-fit: cover;
+  filter: invert(100%);
+  border-radius: 90px 10px 90px 10px;
+}
+
+.theater {
+  position: relative;
+  width: 210px;
+}
+
+.theater img {
+  width: 100%;
+  display: block;
+  filter: blur(2px);
+}
+
+.theater span {
+  position: absolute;
+  top: 80px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  color: white;
+  font-size: 24px;
+  font-family: Arial, sans-serif;
+}
